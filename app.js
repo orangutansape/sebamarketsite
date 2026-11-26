@@ -1,6 +1,6 @@
 const CONTACT_EMAIL = "encinas.leonel@gmail.com";
 
-const products = [
+const allProducts = [
   {
     id: "nintendo-new-3ds-xl",
     name: "Nintendo New 3DS XL Standard — Negro metálico",
@@ -33,6 +33,7 @@ const products = [
   },
   {
     id: "korg-volca-sample",
+    paused: true, // pausado: quizás se vende a amigos
     name: "Korg Volca Sample — Sampler portátil MIDI",
     category: "Música",
     price: 300000,
@@ -63,6 +64,7 @@ const products = [
   },
   {
     id: "novation-launchpad-mini",
+    paused: true, // pausado: quizás se vende a amigos
     name: "Novation Launchpad Mini — Controlador MIDI USB",
     category: "Música",
     price: 135000,
@@ -78,6 +80,7 @@ const products = [
   },
   {
     id: "ovnidrum-9-notas",
+    paused: true, // pausado: quizás se vende a amigos
     name: "OVNI Drum plateado — 9 notas",
     category: "Música",
     price: 620000,
@@ -108,6 +111,7 @@ const products = [
   },
   {
     id: "korg-microkorg-mk1",
+    paused: true, // pausado: quizás se vende a amigos
     name: "Korg microKORG MK1 — Sintetizador + vocoder",
     category: "Música",
     price: 700000,
@@ -119,21 +123,6 @@ const products = [
       "37 mini teclas con velocidad y polifonía de 4 voces.",
       "128 programas, efectos y arpegiador de 6 tipos.",
       "MIDI IN/OUT/THRU, entradas de audio y salidas L/R + auriculares."
-    ]
-  },
-  {
-    id: "lote-cassettes",
-    name: "Lote de cassettes usados",
-    category: "Coleccionables",
-    price: 140000,
-    image: "./assets/images/lote-cassettes.webp",
-    ml: "https://articulo.mercadolibre.com.ar/MLA-3915366764-lote-de-cassettes-usados-azul-marino-_JM",
-    description: "Lote de cassettes usados vendido en conjunto. Ideal para colección, archivo, escucha o proyectos con formato analógico. Consultá por el detalle de títulos, estado y contenido del lote.",
-    specs: [
-      "Venta en lote.",
-      "Formato cassette de audio.",
-      "Producto usado.",
-      "Consultar por títulos individuales, estado y cualquier detalle no visible en la publicación."
     ]
   },
   {
@@ -442,6 +431,9 @@ const products = [
   }
 ];
 
+// Los productos con `paused: true` no se muestran; para volver a publicarlos, borrar esa línea.
+const products = allProducts.filter(product => !product.paused);
+
 const galleryPhotos = {
   "nikon-d7100-80-200-combo": [
     "./assets/photos/nikon-d7100-80-200-combo-01.webp",
@@ -632,13 +624,6 @@ const galleryPhotos = {
     "./assets/photos/huion-h640p-03.webp",
     "./assets/photos/huion-h640p-04.webp",
     "./assets/photos/huion-h640p-05.webp"
-  ],
-  "lote-cassettes": [
-    "./assets/photos/lote-cassettes-01.webp",
-    "./assets/photos/lote-cassettes-02.webp",
-    "./assets/photos/lote-cassettes-03.webp",
-    "./assets/photos/lote-cassettes-04.webp",
-    "./assets/photos/lote-cassettes-05.webp"
   ]
 };
 
